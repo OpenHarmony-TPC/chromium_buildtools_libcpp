@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libc++",
+        "License": "Apache-2.0 WITH LLVM-exception;NCSA;MIT",
+        "License File": "LICENSE.TXT;LICENSE.TXT;LICENSE.TXT",
+        "Version Number": "07572e7b169225ef3a999584cba9d9004631ae66",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxx.git@07572e7b169225ef3a999584cba9d9004631ae66",
+        "Description": "第三方软件libc++，LLVM C++标准库实现"
+    }
+]
